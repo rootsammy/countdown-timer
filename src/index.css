@@ -1,1 +1,24 @@
 @import "tailwindcss";
+
+@font-face {
+    font-family: "Red Hat Text";
+    src: url("./assets/font/RedHatText-VariableFont_wght.ttf");
+}
+
+@theme {
+    --color-lavender: hsl(237, 18%, 59%);
+    --color-pink: hsl(345, 95%, 68%);
+    --color-white: hsl(0, 0%, 100%);
+    --color-slate-700: hsl(236, 21%, 26%);
+    --color-slate-800: hsl(235, 16%, 14%);
+    --color-slate-900: hsl(234, 17%, 12%);
+    --font-sans: "Red Hat Text", sans-serif;
+}
+
+.main {
+    background:  hsl(235, 20%, 13%);
+    background-image:  url("./assets/images/bg-stars.svg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
