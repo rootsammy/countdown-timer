@@ -6,10 +6,10 @@ import igSvg from "./assets/images/icon-instagram.svg";
 
 function App() {
   return (
-    <main className="min-h-screen flex flex-col gap-15 items-center justify-center main font-sans px-2 relative">
+    <main className="min-h-screen w-full grid gap-15 place-items-center main font-sans relative">
       <h1 className="text-white text-3xl tracking-widest text-center font-semibold w-full">WE'RE LAUNCHING SOON</h1>
 
-      <div className="grid grid-cols-4 gap-3">
+      <div className="flex gap-3 w-full max-w-md mx-auto justify-center">
         <div className="flex flex-col gap-5">
           <div className="relative">
             <div className="bg-slate-700 py-5 px-10 rounded-lg"></div>
@@ -55,7 +55,7 @@ function App() {
 
       <div className="">
         <img className="absolute bottom-0 h-50 left-0 z-0" src={patternHills} alt="" />
-        <div className="flex justify-center gap-8 top-50 z-10 relative">
+        <div className="flex justify-center gap-8 top-30 z-10 relative">
           <img src={facebookSvg} alt="" />
           <img src={pinterestSvg} alt="" />
           <img src={igSvg} alt="" />
